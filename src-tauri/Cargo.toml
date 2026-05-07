@@ -1,6 +1,6 @@
 [package]
 name = "todolist"
-version = "0.1.0"
+version = "0.0.1"
 description = "ToDoList desktop application"
 authors = ["ToDoList"]
 edition = "2021"
